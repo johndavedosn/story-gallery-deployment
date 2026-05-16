@@ -1,0 +1,34 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Ali moumen&#39;s writing gallery</title>
+        <link>https://example.org/</link>
+        <description>This is where I write my stories</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>moumenisbest@gmail.com (Mohammed Ali Moumen)</managingEditor>
+            <webMaster>moumenisbest@gmail.com (Mohammed Ali Moumen)</webMaster><lastBuildDate>Sat, 16 May 2026 16:28:47 &#43;0100</lastBuildDate>
+            <atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+        <item>
+    <title>I AM THE FIRE - P2 - &#34;Origins of Malice&#34;</title>
+    <link>https://example.org/posts/iatf-p2/</link>
+    <pubDate>Sat, 16 May 2026 16:28:47 &#43;0100</pubDate>
+    <author>moumenisbest@gmail.com (Mohammed Ali Moumen)</author>
+    <guid>https://example.org/posts/iatf-p2/</guid>
+    <description><![CDATA[<div class="featured-image">
+                <img src="/images/covers/cover-iatf.png" referrerpolicy="no-referrer">
+            </div><p>I was sitting on a park bench by the fountain, my laptop was on my lap because I was working on a college assignment.</p>
+<p>I was too immersed in the essay I was writing that I didn’t notice him entering the park from the side entrance. He walked straight to my bench and sat beside me, grinning.</p>
+<p>“You know, you can never run away from me.” Marcus rubbed my thigh, unannounced.</p>]]></description>
+</item>
+<item>
+    <title>I AM THE FIRE - Part 1 -   &#34;Imperfect Paradise&#34;</title>
+    <link>https://example.org/posts/iatf-p1/</link>
+    <pubDate>Sat, 16 May 2026 01:04:48 &#43;0100</pubDate>
+    <author>moumenisbest@gmail.com (Mohammed Ali Moumen)</author>
+    <guid>https://example.org/posts/iatf-p1/</guid>
+    <description><![CDATA[<div class="featured-image">
+                <img src="/images/covers/cover-iatf.png" referrerpolicy="no-referrer">
+            </div><p><em>What do you desire?</em></p>
+<p>They say all of humanity’s sins are the fault of the Devil,  yet nobody blames me when their girlfriend cheats on them or when their boss takes credit for their work. This is proof that nothing is my fault,  all I did was rebel against Father and that is my only damn fault.</p>
+<p>When the fire of Hell tears through your skin,  bones and flesh and you scream for the sweet relief of death that will never come,  you cannot blame me for it.  You were the one who hurt yourself and the ones around you,  my only job is to make you truly feel the weight of your sins.  The very sins you committed on Earth thinking that there was no punishment and that you had to do what you had to do to survive.</p>]]></description>
+</item>
+</channel>
+</rss>
