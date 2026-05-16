@@ -2,9 +2,9 @@
     xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
     xmlns:xhtml="http://www.w3.org/1999/xhtml"
     ><url>
-            <loc>https://example.org/</loc><lastmod>2026-05-16T16:28:47&#43;01:00</lastmod></url><url>
-            <loc>https://example.org/posts/iatf-p2/</loc><lastmod>2026-05-16T16:28:47&#43;01:00</lastmod></url><url>
-            <loc>https://example.org/posts/</loc><lastmod>2026-05-16T16:28:47&#43;01:00</lastmod></url><url>
-            <loc>https://example.org/posts/iatf-p1/</loc><lastmod>2026-05-16T01:04:48&#43;01:00</lastmod></url><url>
-            <loc>https://example.org/categories/</loc></url><url>
-            <loc>https://example.org/tags/</loc></url></urlset>
+            <loc>http://localhost:1313/</loc><lastmod>2026-05-16T16:28:47&#43;01:00</lastmod></url><url>
+            <loc>http://localhost:1313/posts/iatf-p2/</loc><lastmod>2026-05-16T16:28:47&#43;01:00</lastmod></url><url>
+            <loc>http://localhost:1313/posts/</loc><lastmod>2026-05-16T16:28:47&#43;01:00</lastmod></url><url>
+            <loc>http://localhost:1313/posts/iatf-p1/</loc><lastmod>2026-05-16T01:04:48&#43;01:00</lastmod></url><url>
+            <loc>http://localhost:1313/categories/</loc></url><url>
+            <loc>http://localhost:1313/tags/</loc></url></urlset>
