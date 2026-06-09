@@ -4,7 +4,17 @@
         <link>http://localhost:1313/posts/</link>
         <description>All Posts | Ali moumen&#39;s writing gallery</description>
         <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>moumenisbest@gmail.com (Mohammed Ali Moumen)</managingEditor>
-            <webMaster>moumenisbest@gmail.com (Mohammed Ali Moumen)</webMaster><lastBuildDate>Sat, 16 May 2026 16:28:47 &#43;0100</lastBuildDate><atom:link href="http://localhost:1313/posts/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>moumenisbest@gmail.com (Mohammed Ali Moumen)</webMaster><lastBuildDate>Tue, 09 Jun 2026 19:03:01 &#43;0100</lastBuildDate><atom:link href="http://localhost:1313/posts/" rel="self" type="application/rss+xml" /><item>
+    <title>The Arrival - Chapter 1 - Arthur.</title>
+    <link>http://localhost:1313/posts/the-arrival-c1/</link>
+    <pubDate>Tue, 09 Jun 2026 19:03:01 &#43;0100</pubDate>
+    <author>moumenisbest@gmail.com (Mohammed Ali Moumen)</author>
+    <guid>http://localhost:1313/posts/the-arrival-c1/</guid>
+    <description><![CDATA[<div class="featured-image">
+                <img src="/images/covers/cover-the-arrival.png" referrerpolicy="no-referrer">
+            </div>]]></description>
+</item>
+<item>
     <title>I AM THE FIRE - P2 - &#34;Origins of Malice&#34;</title>
     <link>http://localhost:1313/posts/iatf-p2/</link>
     <pubDate>Sat, 16 May 2026 16:28:47 &#43;0100</pubDate>
